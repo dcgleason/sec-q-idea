@@ -1,0 +1,17 @@
+# Real prospect and client data never goes in git.
+data/
+outbox/
+exports/
+samples/
+.env
+*.csv
+!templates/*.csv
+!tests/fixtures/*.csv
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/

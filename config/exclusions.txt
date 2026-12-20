@@ -1,0 +1,3 @@
+# Company names I must never contact, one per line (current employer, its clients,
+# competitors, anyone with a conflict). Matching ignores case, punctuation and
+# suffixes like Inc / LLC / Ltd. Lines starting with # are ignored.

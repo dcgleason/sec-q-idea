@@ -1,0 +1,41 @@
+# Model used for scoring and opening lines. Every AI command also works with --no-ai.
+model: claude-haiku-5-5
+
+prices:
+  pilot: 750
+  retainer: 1250
+
+cadence:
+  followup_after_days: 4     # first message -> follow-up due
+  no_reply_after_days: 7     # follow-up sent -> suggest "lost: no response"
+  call_window_days: 2        # tonight shows calls booked within this many days
+
+caps:
+  per_night: 10              # new messages per night
+  per_week: 40               # messages (first touches + follow-ups) per calendar week, Mon-Sun
+
+# Targets shown by `desk stats`. Ranges are [low, high].
+targets:
+  reply_rate:
+    warm: [0.30, 0.40]
+    complainer: [0.10, 0.15]
+    partner: [0.15, 0.25]
+  message_to_call: 0.20
+  call_to_pilot: [0.20, 0.25]
+  pilot_to_retainer: 0.60
+
+# Below these, `desk stats` prints a warning.
+warnings:
+  reply_rate:
+    warm: 0.20
+    complainer: 0.05
+  message_to_call: 0.10
+  pilot_to_retainer: 0.40
+  calls_held_without_pilot: 15
+
+kill:
+  calls_held_without_pilot: 30
+
+# Rate warnings only fire once the denominator has at least this many people,
+# so 1 reply out of 6 messages doesn't trip an alarm.
+min_sample_for_rate_warnings: 10

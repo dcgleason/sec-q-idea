@@ -1,0 +1,28 @@
+[project]
+name = "sq-desk"
+version = "0.1.0"
+description = "Private acquisition tooling for the Security Questionnaire Desk"
+requires-python = ">=3.11"
+dependencies = [
+  "typer",
+  "rich",
+  "pyyaml",
+  "anthropic",
+  "python-dotenv",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+desk = "sq_desk.cli:app"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["sq_desk"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

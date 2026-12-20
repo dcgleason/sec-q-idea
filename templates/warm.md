@@ -1,0 +1,1 @@
+Hey {first_name}, hope things are good at {company}. {opening_line} Quick question: who handles customer security questionnaires there right now? I've started a small service that turns them around in 3 business days, so founders and engineers stay off them. If it isn't you, could you point me to the right person?

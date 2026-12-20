@@ -1,0 +1,14 @@
+Notes:
+"When exporting your connection data, you may notice that some of the email addresses are missing. You will only see email addresses for connections who have allowed their connections to see or download their email address using this setting https://www.linkedin.com/psettings/privacy/email. You can learn more here https://www.linkedin.com/help/linkedin/answer/261"
+
+First Name,Last Name,URL,Email Address,Company,Position,Connected On
+Avery,Testwell,https://www.linkedin.com/in/fake-avery-testwell,,Fakeco Analytics,Co-Founder & CEO,04 Mar 2024
+Jordan,Placeholder,https://www.linkedin.com/in/fake-jordan-placeholder,jordan@example.com,Samplestack,CTO,12 Jan 2023
+Riley,Mockford,https://www.linkedin.com/in/fake-riley-mockford,,Dummyflow,VP of Sales,30 Jun 2022
+Casey,Notreal,https://www.linkedin.com/in/fake-casey-notreal,,Fictiv Labs,Director of Marketing,15 Feb 2021
+Morgan,Example,https://www.linkedin.com/in/fake-morgan-example,,Imaginary Federal Inc,Head of Engineering,01 Sep 2020
+Quinn,Sampleton,https://www.linkedin.com/in/fake-quinn-sampleton,,,Independent Consultant,22 Nov 2019
+Taylor,Fixture,https://www.linkedin.com/in/fake-taylor-fixture,,Testbed Cloud,Senior DevOps Engineer,08 Aug 2023
+Avery,Testwell,https://www.linkedin.com/in/fake-avery-testwell,,Fakeco Analytics,Co-Founder & CEO,04 Mar 2024
+Jamie,Stubbs,https://www.linkedin.com/in/fake-jamie-stubbs-2,,Samplestack,Account Executive,10 Oct 2022
+Jordan,Placeholder,https://www.linkedin.com/in/fake-jordan-placeholder-alt,,Samplestack,CTO,12 Jan 2023
